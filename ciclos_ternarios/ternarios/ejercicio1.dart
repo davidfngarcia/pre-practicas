@@ -1,8 +1,8 @@
-//Mostrar "Par" o "impar".
+//mostrar "Par" o "Impar".
 
-void main(){
-  List <int> i = [1, 2, 3, 4, 5];
-  for ( var pares in i){
-  print(pares % 2 == 0 ? "par" : "impar");
-  }
+void main() {
+  int numero = 7;
+
+  String resultado = numero % 2 == 0 ? 'par' : 'impar';
+  print('$numero es $resultado');
 }

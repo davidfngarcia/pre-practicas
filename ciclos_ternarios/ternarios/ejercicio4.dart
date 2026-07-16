@@ -1,8 +1,8 @@
-//mostrar "Activo" o "inactivo" según bool.
+//Mostrar "Activo" o "Inactivo" según un bool.
 
-void main(){
-  List <bool> lista = [true , false];
-  for ( var list in lista ){
-    print(list == true ? "activo" : "inactivo");
-  }
+void main() {
+  bool activo = true;
+
+  String resultado = activo ? 'Activo' : 'Inactivo';
+  print(resultado);
 }

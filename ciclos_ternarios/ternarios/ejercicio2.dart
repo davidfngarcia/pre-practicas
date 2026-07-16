@@ -1,8 +1,8 @@
-// mostrar "POSITIVO" o "NEGATIVPo".
+//mostrar "Positivo" o "Negativo".
 
-void main(){
-  List <int> numeros = [2 , 4 , 6 , -1 , -2 , -3];
-  for( var positivo in numeros){
-    print(positivo >= 0 ? "positivo" : "negativo");
-  }
+void main() {
+  int numero = -5;
+
+  String resultado = numero >= 0 ? 'positivo' : 'negativo';
+  print('$numero es $resultado');
 }

@@ -1,8 +1,11 @@
-// Recorre una lista de frutas e imprime solo las que empiezan con "M".
+//Recorre una lista de frutas e imprime solo las que empiezan con m.
 
-void main(){
-  List<String> frutas = ['fruta1' , 'fruta2' , 'fruta3' , 'fruta4'];
-  for (var letras in frutas){
-    print(letras)
+void main() {
+  List<String> frutas = ['Manzana', 'pera', 'mango', 'Uva', 'melón', 'Fresa'];
+
+  for (var fruta in frutas) {
+    if (fruta.toLowerCase().startsWith('m')) {
+      print(fruta);
+    }
   }
 }

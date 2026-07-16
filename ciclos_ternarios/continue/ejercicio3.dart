@@ -1,9 +1,10 @@
 //Recorre una lista e ignora los valores negativos.
 
-void main(){
-  List <int> i = [ 2 , 4 , 6 , -1 , -2 , -3 ];
-  for ( i = 2 ;  i >= 3; i++){
-    if( i >= 0 ) continue;
-    print(i);
+void main() {
+  List<int> numeros = [4, -8, 15, -16, 23, -3, 42];
+
+  for (var numero in numeros) {
+    if (numero < 0) continue; 
+    print(numero);
   }
 }

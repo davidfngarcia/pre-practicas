@@ -1,8 +1,8 @@
-// mostrar "aprobado" o "repobrado".
+//Mostrar aprobado o reprobado.
 
-void main(){
-  List <int> lista = [ 67 , 50 , 72 , 80];
-  for ( var alumnos in lista){
-    print ( alumnos >= 70 ? "aprobado" : "reprobado");
-  }
+void main() {
+  int nota = 65;
+
+  String resultado = nota >= 60 ? 'aprobado' : 'reprobado';
+  print('Nota $nota: $resultado');
 }

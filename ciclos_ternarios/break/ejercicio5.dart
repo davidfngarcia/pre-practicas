@@ -1,8 +1,15 @@
-//detener un contador cuando llega a 50.
+//Detén un contador cuando llegue a 50.
 
-void main(){
-  for (int i = 1; i <=50 ; i++){
-    if(i == 50) break;
-    print(i);
+void main() {
+  int contador = 0;
+
+  while (true) {
+    contador++;
+    print(contador);
+
+    if (contador == 50) {
+      print('Contador detenido en $contador');
+      break;
+    }
   }
 }

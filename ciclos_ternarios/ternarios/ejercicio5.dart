@@ -1,8 +1,9 @@
-// Encontrar el mayor entre dos números usando un ternario.
+//Encontrar el mayor entre dos números usando un ternario.
 
-void main(){
-  List <int> lista = [2 , 4];
-  for ( var numeros in lista){
-    print( numeros )
-  }
+void main() {
+  int a = 15;
+  int b = 27;
+
+  int mayor = a > b ? a : b;
+  print('El mayor es: $mayor');
 }
